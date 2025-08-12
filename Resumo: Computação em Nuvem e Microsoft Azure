@@ -1,0 +1,31 @@
+Resumo: Computação em Nuvem e Microsoft Azure
+A computação em nuvem revolucionou a forma como empresas e indivíduos utilizam a tecnologia, oferecendo recursos de computação sob demanda pela internet com um modelo de 
+pagamento conforme o uso. Em vez de adquirir e manter uma infraestrutura de TI física e local, é possível acessar serviços como capacidade de processamento, armazenamento 
+e bancos de dados a partir de um provedor de nuvem, como o Microsoft Azure.
+
+O Microsoft Azure é uma das plataformas de nuvem líderes de mercado, oferecendo um portfólio de serviços em constante expansão para atender a diversas necessidades de negócio. 
+Durante o estudo e a prática, o principal aprendizado é a compreensão de como a nuvem democratiza o acesso a tecnologias avançadas e oferece soluções flexíveis, escaláveis e com 
+ótimo custo-benefício.
+
+Principais aprendizados sobre o Azure:
+
+Ampla Gama de Serviços: O Azure não se limita a apenas máquinas virtuais (IaaS - Infraestrutura como Serviço). Ele abrange PaaS (Plataforma como Serviço), SaaS (Software como Serviço) 
+e soluções de computação sem servidor (Serverless). Isso inclui desde bancos de dados gerenciados, como o Banco de Dados SQL do Azure, até serviços de Inteligência Artificial, 
+Machine Learning, Internet das Coisas (IoT) e análise de dados.
+
+Organização e Gerenciamento: Um dos pontos cruciais do aprendizado é a capacidade de navegar e localizar serviços no portal do Azure. A organização por 
+categorias (como Computação, Rede, Armazenamento, Bancos de Dados, etc.) é fundamental para encontrar a ferramenta certa para cada tarefa. A barra de pesquisa global 
+se torna uma aliada poderosa, permitindo localizar recursos, serviços e documentação de forma rápida e eficiente.
+
+Escalabilidade e Elasticidade: A capacidade de aumentar (escalar verticalmente) ou diminuir (escalar horizontalmente) os recursos computacionais de acordo com a demanda é um 
+dos maiores benefícios da nuvem. O Azure permite automatizar esse processo, garantindo que você pague apenas pelo que usa, otimizando custos e mantendo o desempenho.
+
+Segurança e Conformidade: O Azure possui uma infraestrutura robusta de segurança, com diversas camadas de proteção e certificações de conformidade que atendem a padrões globais e 
+setoriais. Aprender a utilizar ferramentas como o Microsoft Defender for Cloud e o gerenciamento de identidades com o Azure Active Directory é essencial para proteger os dados e 
+as aplicações.
+
+Modelo de Custo: Compreender o modelo de "pagamento conforme o uso" (pay-as-you-go) e utilizar a Calculadora de Preços do Azure são habilidades vitais para planejar e 
+gerenciar os custos de um projeto na nuvem, evitando surpresas na fatura.
+
+Em resumo, o desenvolvimento de habilidades no Microsoft Azure capacita o profissional a construir, implantar e gerenciar aplicações e serviços de forma ágil e segura, 
+aproveitando o poder da infraestrutura global da Microsoft para inovar e resolver desafios complexos.
